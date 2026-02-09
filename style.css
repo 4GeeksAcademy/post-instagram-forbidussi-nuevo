@@ -7,15 +7,35 @@
 }
 
 .post-header {
-    display: flex;
-    justify-content: space-between;
     padding: 10px;
 }
 
 .post-icons {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 10px;
+    font-size: 30px;
+}
+
+.header-text p {
+    margin: 0;
+    line-height: 1.2;
+}
+
+.header-left-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.header-text .title {
+    font-size: 14px;
+}
+
+.header-text .subtitle {
+    font-size: 12px;
 }
 
 .imagen {
